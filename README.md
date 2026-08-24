@@ -1,0 +1,1 @@
+# partner-delivery-operating-model
